@@ -1,0 +1,21 @@
+# --- Build output ---
+out/
+bin/
+build/
+*.class
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# --- OS noise ---
+.DS_Store
+Thumbs.db
+
+# --- Logs / temp ---
+*.log
+*.tmp
